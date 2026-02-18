@@ -224,6 +224,9 @@ def set_snake(self, color, reduce=False, mat=None):
 3. **Тіло змії** - синій з градієнтом
 4. **Голова змії** - жовтий 
 
+## Demo  
+![frame_12 0s](https://github.com/user-attachments/assets/dc3f0d1d-8c55-4f4c-bfcb-9b9067329a97)
+https://youtu.be/LGbLxqmCGBI
 
 ## 📝 License
 - Licensed under MIT.
